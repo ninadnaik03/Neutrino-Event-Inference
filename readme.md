@@ -86,3 +86,7 @@ IceCube Collaboration:
 
 https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FPZNO2T&version=&q=&fileAccess=&fileTag=&fileSortField=&fileSortOrder=&tagPresort=true&folderPresort=true
 
+
+## Cross-fitted evaluation
+
+See [EVALUATION.md](EVALUATION.md) for the offline topology benchmark, calibration diagnostics, held-out perturbation analysis, and regression tests.
